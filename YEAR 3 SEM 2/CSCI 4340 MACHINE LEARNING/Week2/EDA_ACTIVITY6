@@ -1,0 +1,65 @@
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+
+df = pd.read_csv("engine.csv")
+
+
+print("Top 5 rows:")
+print(df.head())
+
+
+print("Bottom 5 rows:")
+print(df.tail())
+
+
+print("\nData Types:")
+print(df.dtypes)
+
+
+columns_to_drop = ['Engine Fuel Type', 'Market Category', 'Vehicle Style', 'Popularity', 'Number of Doors', 'Vehicle Size']
+df = df.drop(columns=columns_to_drop, errors='ignore')
+
+
+rename_dict = {
+    "Engine HP": "HP", "Engine Cylinders": "Cylinders", "Transmission Type": "Transmission",
+    "Driven_Wheels": "Drive Mode", "highway MPG": "MPG-H", "city mpg": "MPG-C", "MSRP": "Price"
+}
+df = df.rename(columns=rename_dict)
+
+
+print("\nShape of DataFrame:", df.shape)
+
+
+duplicate_rows_df = df[df.duplicated()]
+print("\nNumber of duplicate rows:", duplicate_rows_df.shape[0])
+
+
+df = df.drop_duplicates()
+
+
+print("\nNumber of rows after removing duplicates:", df.shape[0])
+
+
+df = df.dropna()
+
+
+plt.figure(figsize=(12, 6))
+sns.boxplot(data=df[['Price', 'HP', 'Cylinders']])
+plt.title("Boxplot for Price, HP, and Cylinders")
+plt.show()
+
+
+sns.pairplot(df[['Price', 'HP', 'Cylinders', 'MPG-H', 'MPG-C']])
+plt.show()
+
+
+df.hist(figsize=(12, 8), bins=30)
+plt.suptitle("Feature Histograms")
+plt.show()
+
+plt.figure(figsize=(10, 6))
+sns.heatmap(df.corr(), annot=True, cmap='coolwarm', linewidths=0.5)
+plt.title("Feature Correlation Heatmap")
+plt.show()
