@@ -49,8 +49,3 @@ This collection documents my foundational progression from core programming, mat
 * **INFO 4303** — Technopreneurship
 * **INFO 4304** — ICT and Islam
 
-
-
-1. Open your `university-assignments` repository.
-2. Click the pencil (Edit) icon on `README.md`.
-3. Paste the markdown above and click **Commit changes**.
