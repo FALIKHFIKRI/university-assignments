@@ -2,7 +2,7 @@
 
 This repository serves as a centralized archive of coursework, lab exercises, group projects, and academic assignments completed during my **Bachelor in Computer Science (Honours)** at the **International Islamic University Malaysia (IIUM)**, specializing in **Data Science and Computational Intelligence** (Kulliyyah of Information & Communication Technology).
 
-Graduating with **First Class Honours (CGPA: 3.57)** on **October 8, 2026**, this collection documents my foundational progression from core programming, mathematics, and systems architecture to specialized fields including machine learning, big data analytics, natural language processing, and cryptography.
+This collection documents my foundational progression from core programming, mathematics, and systems architecture to specialized fields including machine learning, big data analytics, natural language processing, and cryptography.
 
 
 ## Coursework & Subjects Taken
