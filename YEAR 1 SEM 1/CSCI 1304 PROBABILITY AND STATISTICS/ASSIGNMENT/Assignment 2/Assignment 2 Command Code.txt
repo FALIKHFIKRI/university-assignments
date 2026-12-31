@@ -1,0 +1,28 @@
+Assignment 2 R Programming Command
+
+data_A <- (55, 70, 44, 36, 40, 63, 40, 44, 34, 38, 60, 47, 52, 32, 32, 50,  53, 32, 28, 31, 52, 32, 34, 32, 50, 26, 29)
+data_P <- c(61, 40, 38, 32, 30, 58, 40, 40, 25, 30, 54, 40, 36, 30, 30, 53, 39, 36, 34, 33, 50, 38, 36, 39, 32)
+sum(data_A)
+sum(data_P)
+min(data_A)
+min(data_P)
+mean(data_A)
+mean(data_P)
+hist(data_A, col= "blue", xlab = "Number of Stories", main = "Atlanta")
+hist(data_P, col= "red", xlab = "Number of Stories", main = "Philadelphia")
+stem(data_A)
+stem(data_P)
+mean (data_A)
+mean (data_P)
+median(data_A)
+median(data_P)
+getmode <- function(v){
+uniqv <- unique(v)
+uniqv[which.max(tabulate(match(v, uniqv)))]
+}
+getmode(data_A)
+getmode(data_P)
+var(data_A)
+var(data_P)
+sd(data_A)
+sd(data_P)

@@ -1,0 +1,358 @@
+
+SQL*Plus: Release 11.2.0.2.0 Production on Tue Nov 15 18:09:21 2022
+
+Copyright (c) 1982, 2014, Oracle.  All rights reserved.
+
+SQL> connect falikh
+Enter password:
+Connected.
+SQL> select * from product
+  2
+SQL> select * from product;
+
+no rows selected
+
+SQL> DROP TABLE PRODUCT;
+DROP TABLE PRODUCT
+           *
+ERROR at line 1:
+ORA-02449: unique/primary keys in table referenced by foreign keys
+
+
+SQL> drop table EMP;
+
+Table dropped.
+
+SQL> drop table employee;
+
+Table dropped.
+
+SQL> drop table LINE;
+
+Table dropped.
+
+SQL> drop table invoice;
+
+Table dropped.
+
+SQL> drop table customer;
+
+Table dropped.
+
+SQL> drop table product;
+
+Table dropped.
+
+SQL> CREATE TABLE PRODUCT(
+  2  P_CODE VARCHAR2(10) PRIMARY KEY,
+  3  P_DESCRIPT VARCHAR2(35) NOT NULL,
+  4  P_INDATE DATE NOT NULL,
+  5  P_QOH NUMBER(5),
+  6  P_MIN NUMBER(5) NOT NULL,
+  7  P_PRICE NUMBER(8,2) NOT NULL,
+  8  P_DISCOUNT NUMBER(5,2) NOT NULL);
+
+Table created.
+
+SQL> INSERT INTO PRODUCT VALUES('11QER/31','Power painter 15 psi. 3-nozzle' ,TO_DATE('03-NOV-2017','DD-MON-YYYY'), 8, 5,109.99,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('13-Q2/P2','7.25-in. pwr. saw blade' ,TO_DATE('13-DEC-2017','DD-MON-YYYY'), 32, 15, 14.99,0.05);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('14-Q1/L3','9.00-in. pwr. saw blade' ,TO_DATE('13-NOV-2017','DD-MON-YYYY'), NULL, 12, 17.49,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('1546-QQ2','Hrd. cloth 1/4-in. 2x50' ,TO_DATE('15-JAN-2018','DD-MON-YYYY'), 15, 8, 39.95,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('1558-QW1','Hrd. cloth 1/2-in. 3x50' ,TO_DATE('15-JAN-2018','DD-MON-YYYY'), 23, 5, 43.99,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('2232/QTY','B and D jigsaw 12-in. blade' ,TO_DATE('30-DEC-2017','DD-MON-YYYY'), 8, 5,109.92,0.05);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('2232/QWE','B and D jigsaw 8-in. blade' ,TO_DATE('24-DEC-2017','DD-MON-YYYY'), 6, 5, 99.87,0.05);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('2238/QPD','B and D cordless drill 1/2-in.' ,TO_DATE('20-JAN-2018','DD-MON-YYYY'), NULL, 5, 38.95,0.05)
+  2  INSERT INTO PRODUCT VALUES('23109-HB','Claw hammer' ,TO_DATE('20-JAN-2018','DD-MON-YYYY'), 23, 10, 9.95,0.10);
+INSERT INTO PRODUCT VALUES('23109-HB','Claw hammer' ,TO_DATE('20-JAN-2018','DD-MON-YYYY'), 23, 10, 9.95,0.10)
+*
+ERROR at line 2:
+ORA-00933: SQL command not properly ended
+
+
+SQL> INSERT INTO PRODUCT VALUES('23114-AA','Sledge hammer 12 lb.' ,TO_DATE('02-JAN-2018','DD-MON-YYYY'), 8, 5, 14.40,0.05);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('54778-2T','Rat-tail file 1/8-in. fine' ,TO_DATE('15-DEC-2017','DD-MON-YYYY'), 43, 20, 4.99,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('89-WRE-Q','Hicut chain saw 16 in.' ,TO_DATE('07-FEB-2018','DD-MON-YYYY'), 11, 5,256.99,0.05);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('PVC23DRT','PVC pipe 3.5-in. 8-ft' ,TO_DATE('20-FEB-2018','DD-MON-YYYY'),188, 75, 5.87,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('SM-18277','1.25-in. metal screw 25' ,TO_DATE('01-MAR-2018','DD-MON-YYYY'),NULL, 75, 6.99,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('SW-23116','2.5-in. wd. screw 50' ,TO_DATE('24-FEB-2018','DD-MON-YYYY'),NULL,100, 8.45,0.00);
+
+1 row created.
+
+SQL> INSERT INTO PRODUCT VALUES('WR3/TT3' ,'Steel matting 4x8x1/6 .5 mesh',TO_DATE('17-JAN-2018','DD-MON-YYYY'), 18, 5,119.95,0.10);
+
+1 row created.
+
+SQL> select * from product;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN
+---------- ----------------------------------- --------- ---------- ----------
+   P_PRICE P_DISCOUNT
+---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5
+    109.99          0
+
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15
+     14.99        .05
+
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12
+     17.49          0
+
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN
+---------- ----------------------------------- --------- ---------- ----------
+   P_PRICE P_DISCOUNT
+---------- ----------
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8
+     39.95          0
+
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5
+     43.99          0
+
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5
+    109.92        .05
+
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN
+---------- ----------------------------------- --------- ---------- ----------
+   P_PRICE P_DISCOUNT
+---------- ----------
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5
+     99.87        .05
+
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5
+      14.4        .05
+
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20
+      4.99          0
+
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN
+---------- ----------------------------------- --------- ---------- ----------
+   P_PRICE P_DISCOUNT
+---------- ----------
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5
+    256.99        .05
+
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75
+      5.87          0
+
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75
+      6.99          0
+
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN
+---------- ----------------------------------- --------- ---------- ----------
+   P_PRICE P_DISCOUNT
+---------- ----------
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100
+      8.45          0
+
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5
+    119.95         .1
+
+
+14 rows selected.
+
+SQL> set pagesize 20
+SQL> set linesize 100
+SQL>
+SQL> select * from product;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5     109.99         0
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99       .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8      39.95         0
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5      43.99         0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92       .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87       .05
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5       14.4       .05
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5     256.99       .05
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75       6.99         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5     119.95        .1
+
+14 rows selected.
+
+SQL> set linesize 200
+SQL> select * from product;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5     109.99         0
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99       .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8      39.95         0
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5      43.99         0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92       .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87       .05
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5       14.4       .05
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5     256.99       .05
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75       6.99         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5     119.95        .1
+
+14 rows selected.
+
+SQL> set linesize 10000000
+SP2-0267: linesize option 10000000 out of range (1 through 32767)
+SQL> set linesize 10000
+SQL> select * from product;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5     109.99         0
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99       .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8      39.95         0
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5      43.99         0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92       .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87       .05
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5       14.4       .05
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5     256.99       .05
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75       6.99         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5     119.95        .1
+
+14 rows selected.
+
+SQL> set linesize 200
+SQL> set pagesize 30
+SQL> select * from product;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5     109.99         0
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99       .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8      39.95         0
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5      43.99         0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92       .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87       .05
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5       14.4       .05
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5     256.99       .05
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75       6.99         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5     119.95        .1
+
+14 rows selected.
+
+SQL> set pagesize 20
+SQL> set linesize 100
+SQL> select * from product;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5     109.99         0
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99       .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8      39.95         0
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5      43.99         0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92       .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87       .05
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5       14.4       .05
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5     256.99       .05
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75       6.99         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5     119.95        .1
+
+14 rows selected.
+
+SQL> select * from product
+  2  where P_CODE NOT IN ('2238/QPD','89-WRE-Q','SM-18277');
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+11QER/31   Power painter 15 psi. 3-nozzle      03-NOV-17          8          5     109.99         0
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99       .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+1546-QQ2   Hrd. cloth 1/4-in. 2x50             15-JAN-18         15          8      39.95         0
+1558-QW1   Hrd. cloth 1/2-in. 3x50             15-JAN-18         23          5      43.99         0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92       .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87       .05
+23114-AA   Sledge hammer 12 lb.                02-JAN-18          8          5       14.4       .05
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+WR3/TT3    Steel matting 4x8x1/6 .5 mesh       17-JAN-18         18          5     119.95        .1
+
+12 rows selected.
+
+SQL> select * from product
+  2  where p_price < 20 AND p_discount = 0;
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49         0
+54778-2T   Rat-tail file 1/8-in. fine          15-DEC-17         43         20       4.99         0
+PVC23DRT   PVC pipe 3.5-in. 8-ft               20-FEB-18        188         75       5.87         0
+SM-18277   1.25-in. metal screw 25             01-MAR-18                    75       6.99         0
+SW-23116   2.5-in. wd. screw 50                24-FEB-18                   100       8.45         0
+
+SQL> select * from product
+  2  where p_descript LIKE '%saw%';
+
+P_CODE     P_DESCRIPT                          P_INDATE       P_QOH      P_MIN    P_PRICE P_DISCOUNT
+---------- ----------------------------------- --------- ---------- ---------- ---------- ----------
+13-Q2/P2   7.25-in. pwr. saw blade             13-DEC-17         32         15      14.99        .05
+14-Q1/L3   9.00-in. pwr. saw blade             13-NOV-17                    12      17.49          0
+2232/QTY   B and D jigsaw 12-in. blade         30-DEC-17          8          5     109.92        .05
+2232/QWE   B and D jigsaw 8-in. blade          24-DEC-17          6          5      99.87        .05
+89-WRE-Q   Hicut chain saw 16 in.              07-FEB-18         11          5     256.99        .05
+
+SQL> select * from product
+  2  SELECT SUM(P_QOH);
+SELECT SUM(P_QOH)
+*
+ERROR at line 2:
+ORA-00933: SQL command not properly ended
+
+
+SQL>

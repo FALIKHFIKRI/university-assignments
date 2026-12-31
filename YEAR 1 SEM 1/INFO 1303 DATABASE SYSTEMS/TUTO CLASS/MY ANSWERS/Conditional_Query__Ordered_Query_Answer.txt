@@ -1,0 +1,69 @@
+
+SQL*Plus: Release 11.2.0.2.0 Production on Wed Dec 7 23:34:33 2022
+
+Copyright (c) 1982, 2014, Oracle.  All rights reserved.
+
+SQL> connect falikh
+Enter password:
+ERROR:
+ORA-01017: invalid username/password; logon denied
+
+
+SQL> connecr falikh
+SP2-0734: unknown command beginning "connecr fa..." - rest of line ignored.
+SQL> connect falikh
+Enter password:
+Connected.
+SQL> select * from staff
+  2  where sex ='F';
+
+STAFFNO FNAME    LNAME    POSITION   SEX DOB           SALARY BRANCHNO
+------- -------- -------- ---------- --- --------- ---------- --------
+SG37    Ann      Beech    Assistant  F   10-NOV-60      12000 B003
+SA9     Mary     Howe     Assistant  F   19-FEB-70       9000 B007
+SG5     Susan    Brand    Manager    F   03-JUN-40      24000 B003
+SL41    Julie    Lee      Assistant  F   13-JUN-65       9000 B005
+
+SQL> select DISTINCT(position) from staff;
+
+POSITION
+----------
+Manager
+Assistant
+Supervisor
+
+SQL> select staffNo, fName, lName
+  2  from staff
+  3  where branchno ='B003';
+
+STAFFNO FNAME    LNAME
+------- -------- --------
+SG37    Ann      Beech
+SG14    David    Ford
+SG5     Susan    Brand
+
+SQL> select position, salary from staff
+  2  order by salary desc;
+
+POSITION       SALARY
+---------- ----------
+Manager         30000
+Manager         24000
+Supervisor      18000
+Assistant       12000
+Assistant        9000
+Assistant        9000
+
+6 rows selected.
+
+SQL> select * from staff
+  2  where branchno='B003'
+  3  order by salary ASC;
+
+STAFFNO FNAME    LNAME    POSITION   SEX DOB           SALARY BRANCHNO
+------- -------- -------- ---------- --- --------- ---------- --------
+SG37    Ann      Beech    Assistant  F   10-NOV-60      12000 B003
+SG14    David    Ford     Supervisor M   24-MAR-58      18000 B003
+SG5     Susan    Brand    Manager    F   03-JUN-40      24000 B003
+
+SQL> CUST_COUNTRY
