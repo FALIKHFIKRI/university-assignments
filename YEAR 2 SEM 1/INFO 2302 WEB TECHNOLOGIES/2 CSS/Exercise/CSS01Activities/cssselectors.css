@@ -1,0 +1,31 @@
+body {  
+    background-color: cyan;
+}
+       
+h1 {
+     color: blue;
+     text-align:center;
+     font-family: Arial, Helvetica, sans-serif;
+     font-style: italic;
+ }
+
+.rainbowblock {
+     background-color: grey;
+     color: white;
+     text-align: right;
+     font-style: oblique;
+     font-stretch: ultra-expanded;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+
+ .rainbowstripes {
+     font-family: 'Courier New', Courier, monospace;
+     font-weight: 700;
+ }
+ #red{background-color: red;}
+ #orange{background-color: orange;}
+ #yellow{background-color: yellow;}
+ #green{background-color: green;}
+ #blue{background-color: blue;}
+ #indigo{background-color: indigo;}
+ #violet{background-color: violet;}

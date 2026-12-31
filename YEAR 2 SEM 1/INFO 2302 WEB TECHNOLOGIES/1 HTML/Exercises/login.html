@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/my-handling-form-page" method="post">
+        <ul>
+            <li>
+                <label for="name">Name:</label>
+                <span aria-label="required">*</span>
+                <input type="text" id="name" name="user_name"/>
+            </li>
+            <li>
+                <label for="mail">Email:</label>
+                <input type="email" id="mail" name="user_email" />
+            </li>
+            <li>
+                <label for="pswd">Password:</label>
+                <span aria-label="required">*</span>
+                <input type="password" id="pswd" name="password" oninput="validatePassword()" required />
+                <span id="passwordMessage"></span>
+            </li>
+            <li>
+                <label for="msg">Message:</label>
+                <textarea id="msg" name="user_message"></textarea>
+            </li>
+        </ul>
+        
+        <class="button">
+                <button type="reset">Reset</button>
+                <button type="login" disabled>Login</button>
+
+    </form>
+    <form><!—required-->
+        <label for="choose">Would you prefer a banana or cherry? (required)</label>
+        <input id="choose" name="i-like" required 
+        required
+        minlength="6"
+        maxlength="6" />
+        <button>Submit</button>
+
+        <fieldset>
+            <legend>Fruit juice size</legend>
+            <p>
+            <input type="radio" name="size" id="size_1" value="small" />
+            <label for="size_1">Small</label>
+            </p>
+            <p>
+            <input type="radio" name="size" id="size_2" value="medium" />
+            <label for="size_2">Medium</label>
+            </p>
+            <p>
+            <input type="radio" name="size" id="size_3" value="large" />
+            <label for="size_3">Large</label>
+            </p>
+            </fieldset>
+        </form>
+
+        <fieldset>
+            <legend>Choose all the vegetables you like to
+            eat</legend>
+            <ul>
+            <li>
+            <label for="carrots">Carrots</label>
+            <input
+            type="radio"
+            id="carrots"
+            name="vegetable"
+            value="carrots"
+            checked />
+            </li>
+            <li>
+            <label for="peas">Peas</label>
+            <input type="checkbox" id="peas" name="vegetable" value="peas" />
+            </li>
+            <li>
+            <label for="cabbage">Cabbage</label><input type="checkbox" id="cabbage" name="vegetable" value="cabbage" />
+            </li>
+            </ul>
+            </fieldset>
+
+
+        <script>
+            // Function to validate the password
+            function validatePassword() {
+                var passwordField = document.getElementById("pswd");
+                var passwordMessage = document.getElementById("passwordMessage");
+    
+                var password = passwordField.value;
+    
+                var regexDigit = /^(?=.*[0-9])/;
+                var regexSpecial = /^(?=.*[\W_])/;
+                var regexLength = /^.{8,20}$/;
+    
+                if (regexDigit.test(password) && regexSpecial.test(password) && regexLength.test(password)) {
+                    passwordMessage.textContent = "Password is valid.";
+                    passwordMessage.style.color = "green";
+                    document.querySelector("button[type='login']").disabled = false;
+                } else {
+                    passwordMessage.textContent = "Password is not valid.";
+                    passwordMessage.style.color = "red";
+                    document.querySelector("button[type='login']").disabled = true;
+                }
+            }
+        </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+Useful CSS properties:
+
+color            //use color name, hexadecimal or rgb color
+		 //eg: pink       #ffc0cb       rgb(255,192,203)
+                 //eg: white      #ffffff       rgb(255,255,255)
+text-align       //left, right, center
+background-color //use color name, hexadecimal or rgb color
+font-family      //<first-font-type>, <second-font-type>, <generic-font-family>
+
+Eg:
+h1 {
+	color: blue;
+	text-align: center;
+}

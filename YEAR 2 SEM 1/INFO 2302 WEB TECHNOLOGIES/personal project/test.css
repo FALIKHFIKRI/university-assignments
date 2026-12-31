@@ -1,0 +1,108 @@
+:root {
+  --companyColourOne: #FEFEFE;
+  --companyColourTwo: #E8EDDF;
+  --companyColourThree: #CFDBD5;
+  --companyColourFour: #F5CB5C;
+  --companyColourFive: #4B4E4B;
+  --companyColourSix: #242423;
+  --companyColourSeven: #0A0A0A;
+}
+
+/* Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Manrope:wght@400;600&display=swap');
+
+/* Font Variables */
+:root {
+  --montserrat: 'Montserrat', sans-serif;
+  --manrope: 'Manrope', sans-serif;
+}
+
+/* Lenis Scroll */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Typography */
+h1 {
+  margin: 0;
+  font-family: var(--montserrat);
+  font-size: 32px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 42px;
+}
+
+/* Sections */
+
+
+.four {
+  background-color: pink;
+  z-index: 4;
+  color: var(--companyColourSeven);
+}
+
+.four.section_to-pin {
+  height: 100vh;
+  left: 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: hidden;
+}
+
+.four .section_pin {
+  height: 50vh;
+  padding: 120px 12vw 120px 2vw;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+}
+
+.section.four .section_pin .content_wrapper {
+  min-width: 777px;
+  padding: 0vw 6vw 0vw 2vw;
+}
+
+.section.four .section_pin .image_wrapper {
+  min-width: 60vw;
+  padding: 0vw 2vw 0vw 2vw;
+  position: relative;
+  opacity: .7;
+  transition: opacity .3s cubic-bezier(0.51, 0.18, 0, 0.88);
+
+}
+
+.section.four .section_pin .image_wrapper .image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.section.four .section_pin .image_wrapper.active {
+  opacity: 1;
+}
+
+
+
+.grid-container {
+  width: 100%;
+}
+

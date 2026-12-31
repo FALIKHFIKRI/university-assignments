@@ -1,0 +1,920 @@
+.atlus-cookie-modal html,
+  .atlus-cookie-modal body,
+  .atlus-cookie-modal div,
+  .atlus-cookie-modal span,
+  .atlus-cookie-modal applet,
+  .atlus-cookie-modal object,
+  .atlus-cookie-modal iframe,
+  .atlus-cookie-modal h1,
+  .atlus-cookie-modal h2,
+  .atlus-cookie-modal h3,
+  .atlus-cookie-modal h4,
+  .atlus-cookie-modal h5,
+  .atlus-cookie-modal h6,
+  .atlus-cookie-modal p,
+  .atlus-cookie-modal blockquote,
+  .atlus-cookie-modal pre,
+  .atlus-cookie-modal a,
+  .atlus-cookie-modal abbr,
+  .atlus-cookie-modal acronym,
+  .atlus-cookie-modal address,
+  .atlus-cookie-modal big,
+  .atlus-cookie-modal cite,
+  .atlus-cookie-modal code,
+  .atlus-cookie-modal del,
+  .atlus-cookie-modal dfn,
+  .atlus-cookie-modal em,
+  .atlus-cookie-modal img,
+  .atlus-cookie-modal ins,
+  .atlus-cookie-modal kbd,
+  .atlus-cookie-modal q,
+  .atlus-cookie-modal s,
+  .atlus-cookie-modal samp,
+  .atlus-cookie-modal small,
+  .atlus-cookie-modal strike,
+  .atlus-cookie-modal strong,
+  .atlus-cookie-modal sub,
+  .atlus-cookie-modal sup,
+  .atlus-cookie-modal tt,
+  .atlus-cookie-modal var,
+  .atlus-cookie-modal b,
+  .atlus-cookie-modal u,
+  .atlus-cookie-modal i,
+  .atlus-cookie-modal center,
+  .atlus-cookie-modal dl,
+  .atlus-cookie-modal dt,
+  .atlus-cookie-modal dd,
+  .atlus-cookie-modal ol,
+  .atlus-cookie-modal ul,
+  .atlus-cookie-modal li,
+  .atlus-cookie-modal fieldset,
+  .atlus-cookie-modal form,
+  .atlus-cookie-modal label,
+  .atlus-cookie-modal legend,
+  .atlus-cookie-modal table,
+  .atlus-cookie-modal caption,
+  .atlus-cookie-modal tbody,
+  .atlus-cookie-modal tfoot,
+  .atlus-cookie-modal thead,
+  .atlus-cookie-modal tr,
+  .atlus-cookie-modal th,
+  .atlus-cookie-modal td,
+  .atlus-cookie-modal article,
+  .atlus-cookie-modal aside,
+  .atlus-cookie-modal canvas,
+  .atlus-cookie-modal details,
+  .atlus-cookie-modal embed,
+  .atlus-cookie-modal figure,
+  .atlus-cookie-modal figcaption,
+  .atlus-cookie-modal footer,
+  .atlus-cookie-modal header,
+  .atlus-cookie-modal hgroup,
+  .atlus-cookie-modal menu,
+  .atlus-cookie-modal nav,
+  .atlus-cookie-modal output,
+  .atlus-cookie-modal ruby,
+  .atlus-cookie-modal section,
+  .atlus-cookie-modal summary,
+  .atlus-cookie-modal time,
+  .atlus-cookie-modal mark,
+  .atlus-cookie-modal audio,
+  .atlus-cookie-modal video,
+  .atlus-cookie-message html,
+  .atlus-cookie-message body,
+  .atlus-cookie-message div,
+  .atlus-cookie-message span,
+  .atlus-cookie-message applet,
+  .atlus-cookie-message object,
+  .atlus-cookie-message iframe,
+  .atlus-cookie-message h1,
+  .atlus-cookie-message h2,
+  .atlus-cookie-message h3,
+  .atlus-cookie-message h4,
+  .atlus-cookie-message h5,
+  .atlus-cookie-message h6,
+  .atlus-cookie-message p,
+  .atlus-cookie-message blockquote,
+  .atlus-cookie-message pre,
+  .atlus-cookie-message a,
+  .atlus-cookie-message abbr,
+  .atlus-cookie-message acronym,
+  .atlus-cookie-message address,
+  .atlus-cookie-message big,
+  .atlus-cookie-message cite,
+  .atlus-cookie-message code,
+  .atlus-cookie-message del,
+  .atlus-cookie-message dfn,
+  .atlus-cookie-message em,
+  .atlus-cookie-message img,
+  .atlus-cookie-message ins,
+  .atlus-cookie-message kbd,
+  .atlus-cookie-message q,
+  .atlus-cookie-message s,
+  .atlus-cookie-message samp,
+  .atlus-cookie-message small,
+  .atlus-cookie-message strike,
+  .atlus-cookie-message strong,
+  .atlus-cookie-message sub,
+  .atlus-cookie-message sup,
+  .atlus-cookie-message tt,
+  .atlus-cookie-message var,
+  .atlus-cookie-message b,
+  .atlus-cookie-message u,
+  .atlus-cookie-message i,
+  .atlus-cookie-message center,
+  .atlus-cookie-message dl,
+  .atlus-cookie-message dt,
+  .atlus-cookie-message dd,
+  .atlus-cookie-message ol,
+  .atlus-cookie-message ul,
+  .atlus-cookie-message li,
+  .atlus-cookie-message fieldset,
+  .atlus-cookie-message form,
+  .atlus-cookie-message label,
+  .atlus-cookie-message legend,
+  .atlus-cookie-message table,
+  .atlus-cookie-message caption,
+  .atlus-cookie-message tbody,
+  .atlus-cookie-message tfoot,
+  .atlus-cookie-message thead,
+  .atlus-cookie-message tr,
+  .atlus-cookie-message th,
+  .atlus-cookie-message td,
+  .atlus-cookie-message article,
+  .atlus-cookie-message aside,
+  .atlus-cookie-message canvas,
+  .atlus-cookie-message details,
+  .atlus-cookie-message embed,
+  .atlus-cookie-message figure,
+  .atlus-cookie-message figcaption,
+  .atlus-cookie-message footer,
+  .atlus-cookie-message header,
+  .atlus-cookie-message hgroup,
+  .atlus-cookie-message menu,
+  .atlus-cookie-message nav,
+  .atlus-cookie-message output,
+  .atlus-cookie-message ruby,
+  .atlus-cookie-message section,
+  .atlus-cookie-message summary,
+  .atlus-cookie-message time,
+  .atlus-cookie-message mark,
+  .atlus-cookie-message audio,
+  .atlus-cookie-message video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: inherit;
+    font-size: 100%;
+    vertical-align: baseline;
+  }
+  .atlus-cookie-modal html, .atlus-cookie-message html {
+    line-height: 1;
+  }
+  .atlus-cookie-modal ol,
+  .atlus-cookie-modal ul,
+  .atlus-cookie-message ol,
+  .atlus-cookie-message ul {
+    list-style: none;
+  }
+  .atlus-cookie-modal table, .atlus-cookie-message table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+  .atlus-cookie-modal caption,
+  .atlus-cookie-modal th,
+  .atlus-cookie-modal td,
+  .atlus-cookie-message caption,
+  .atlus-cookie-message th,
+  .atlus-cookie-message td {
+    text-align: left;
+    font-weight: normal;
+    vertical-align: middle;
+  }
+  .atlus-cookie-modal q,
+  .atlus-cookie-modal blockquote,
+  .atlus-cookie-message q,
+  .atlus-cookie-message blockquote {
+    quotes: none;
+  }
+  .atlus-cookie-modal q:before,
+  .atlus-cookie-modal q:after,
+  .atlus-cookie-modal blockquote:before,
+  .atlus-cookie-modal blockquote:after,
+  .atlus-cookie-message q:before,
+  .atlus-cookie-message q:after,
+  .atlus-cookie-message blockquote:before,
+  .atlus-cookie-message blockquote:after {
+    content: "";
+    content: none;
+  }
+  .atlus-cookie-modal a img, .atlus-cookie-message a img {
+    border: none;
+  }
+  .atlus-cookie-modal article,
+  .atlus-cookie-modal aside,
+  .atlus-cookie-modal details,
+  .atlus-cookie-modal figcaption,
+  .atlus-cookie-modal figure,
+  .atlus-cookie-modal footer,
+  .atlus-cookie-modal header,
+  .atlus-cookie-modal hgroup,
+  .atlus-cookie-modal main,
+  .atlus-cookie-modal menu,
+  .atlus-cookie-modal nav,
+  .atlus-cookie-modal section,
+  .atlus-cookie-modal summary,
+  .atlus-cookie-message article,
+  .atlus-cookie-message aside,
+  .atlus-cookie-message details,
+  .atlus-cookie-message figcaption,
+  .atlus-cookie-message figure,
+  .atlus-cookie-message footer,
+  .atlus-cookie-message header,
+  .atlus-cookie-message hgroup,
+  .atlus-cookie-message main,
+  .atlus-cookie-message menu,
+  .atlus-cookie-message nav,
+  .atlus-cookie-message section,
+  .atlus-cookie-message summary {
+    display: block;
+  }
+.toggle-box {
+  width: 68px;
+  height: 35px;
+  position: relative;
+  display: inline-block;
+}
+.toggle_input {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  opacity: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color:rgba(0,0,0,0);
+}
+.toggle_label {
+  width: 68px;
+  height: 35px;
+  background: #2e2e2e;
+  position: relative;
+  display: inline-block;
+  border-radius: 40px;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  -webkit-tap-highlight-color:rgba(0,0,0,0);
+}
+.toggle_label:after {
+    content: "";
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-radius: 100%;
+    left: 3px;
+    top: 3px;
+    z-index: 2;
+    background: #fff;
+    -webkit-box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+  }
+.toggle_label:before {
+    content: "";
+    background: url(../img/toggle_cross_26a0914209887c2b74aea5c838675db0.png) no-repeat;
+    background-size: contain;
+    position: absolute;
+    top: 26%;
+    left: 55%;
+    width: 14px;
+    height: 14px;
+  }
+.toggle_input:checked + .toggle_label {
+  background-color: #d2001f;
+}
+.toggle_input:checked + .toggle_label:after {
+  left: 38px;
+}
+.toggle_input:checked + .toggle_label:before {
+  background: url(../img/toggle_check_1806b9cd66af7eb3557d5a9ac63d6c3c.png) no-repeat;
+  background-size: contain;
+  width: 16px;
+  height: 16px;
+  left: 21%;
+}
+.toggle_button {
+  position: relative;
+  width: 68px;
+  height: 35px;
+  margin: auto;
+}
+.atlus-cookie-modal {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  pointer-events: none;
+  display: none;
+  color: black;
+  z-index: 2147483647;
+  font-family: "\30D2\30E9\30AE\30CE\89D2\30B4   ProN W3", "Hiragino Kaku Gothic ProN", "\30E1\30A4\30EA\30AA", Meiryo, sans-serif;
+}
+.atlus-cookie-modal.show {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+.atlus-cookie-modal button,
+  .atlus-cookie-modal a,
+  .atlus-cookie-modal input {
+    cursor: pointer;
+    pointer-events: auto;
+  }
+.atlus-cookie-modal .wrapper {
+    width: 550px;
+    min-height: 640px;
+    min-width: auto;
+    background-color: white;
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    -webkit-box-shadow: 8px 0px 9px 1px rgba(0, 0, 0, 0.38);
+            box-shadow: 8px 0px 9px 1px rgba(0, 0, 0, 0.38);
+  }
+.atlus-cookie-modal .wrapper h2 {
+      margin: 65px 0 0 27px;
+      font-size: 15px;
+      font-weight: bold;
+      color: black;
+    }
+.atlus-cookie-modal .wrapper .detail {
+      margin: 15px 15px 0 27px;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+.atlus-cookie-modal .wrapper .detail a {
+        color: black;
+        text-decoration: underline !important;
+      }
+.atlus-cookie-modal .wrapper .check-list {
+      margin: 65px 20px 0 !important;
+    }
+.atlus-cookie-modal .wrapper .check-list li {
+        border: solid 1px #9b9b9b;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        margin: 8px 0 !important;
+        height: 48px;
+        position: relative;
+        font-weight: bold;
+        font-size: 12px;
+        float: none !important;
+      }
+.atlus-cookie-modal .wrapper .check-list li .cookie-type {
+          margin-left: 17px;
+        }
+.atlus-cookie-modal .wrapper .check-list li .remark {
+          color: #d2001f;
+          position: absolute;
+          right: 86px;
+          font-size: 11px;
+        }
+.atlus-cookie-modal .wrapper .check-list li .toggle-box {
+          position: absolute;
+          right: 5px;
+        }
+.atlus-cookie-modal .wrapper .buttons {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      width: 100%;
+      -webkit-box-pack: center;
+          -ms-flex-pack: center;
+              justify-content: center;
+      margin: 35px 0 40px !important;
+    }
+.atlus-cookie-modal .wrapper .buttons li {
+        margin: 0 !important;
+      }
+.atlus-cookie-modal .wrapper .buttons button {
+        border-radius: 2px;
+        color: white;
+        font-weight: bold;
+        height: 45px;
+        border: none;
+        background-color: black;
+        color: white;
+        border-radius: 20px;
+      }
+.atlus-cookie-modal .wrapper .buttons .deny-button {
+        margin: 0 15px 0 0;
+        width: 180px;
+      }
+.atlus-cookie-modal .wrapper .buttons .save-button {
+        width: 180px;
+      }
+.atlus-cookie-modal .wrapper .close-btn {
+      display: block;
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      top: 5px;
+      right: 5px;
+      border: none;
+      background: none;
+    }
+.atlus-cookie-modal .wrapper .close-btn:before,
+      .atlus-cookie-modal .wrapper .close-btn:after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 2px;
+        height: 20px;
+        background: #333;
+        min-height: auto;
+      }
+.atlus-cookie-modal .wrapper .close-btn:before {
+        -webkit-transform: translate(-50%, -50%) rotate(45deg);
+                transform: translate(-50%, -50%) rotate(45deg);
+      }
+.atlus-cookie-modal .wrapper .close-btn:after {
+        -webkit-transform: translate(-50%, -50%) rotate(-45deg);
+                transform: translate(-50%, -50%) rotate(-45deg);
+      }
+.atlus-cookie-message {
+  position: fixed;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  color: white;
+  padding: 35px 0;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 2147483647;
+  -webkit-transition: 0.4s ease-in;
+  transition: 0.4s ease-in;
+  -webkit-transform: translateY(100%);
+          transform: translateY(100%);
+  font-family: "\30D2\30E9\30AE\30CE\89D2\30B4   ProN W3", "Hiragino Kaku Gothic ProN", "\30E1\30A4\30EA\30AA", Meiryo, sans-serif;
+}
+.atlus-cookie-message .wrapper {
+    width: 1280px;
+    position: relative;
+    margin: auto;
+    margin: 0 auto;
+    display: block;
+    overflow: visible;
+  }
+.atlus-cookie-message.show {
+    -webkit-transform: none;
+            transform: none;
+    opacity: 1;
+    pointer-events: auto;
+  }
+.atlus-cookie-message button {
+    cursor: pointer;
+  }
+.atlus-cookie-message .wrapper {
+    width: 1280px;
+    position: relative;
+    margin: auto;
+  }
+.atlus-cookie-message .wrapper .detail {
+      display: inline-block;
+      width: 650px;
+      margin-left: 70px;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+.atlus-cookie-message .wrapper .detail a {
+        color: white;
+        display: inline;
+        text-decoration: underline !important;
+      }
+.atlus-cookie-message .wrapper .buttons {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      width: 415px;
+      position: absolute;
+      top: 10px;
+      right: 65px;
+      margin: 0 !important;
+    }
+.atlus-cookie-message .wrapper .buttons li {
+        margin: 0 !important;
+      }
+.atlus-cookie-message .wrapper .buttons button {
+        border-radius: 2px;
+        color: white;
+        font-weight: bold;
+        height: 35px;
+        border: none;
+      }
+.atlus-cookie-message .wrapper .buttons .setting-button {
+        background-color: black;
+        border: 1px white solid;
+        margin: 0 20px;
+        width: 127px;
+      }
+.atlus-cookie-message .wrapper .buttons .allow-button {
+        width: 145px;
+        border-radius: 20px;
+        background-color: white;
+        color: black;
+        width: 127px;
+      }
+.atlus-cookie-message .wrapper .close-btn {
+      display: block;
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      top: 18px;
+      right: 34px;
+      border: none;
+      background: none;
+    }
+.atlus-cookie-message .wrapper .close-btn:before,
+      .atlus-cookie-message .wrapper .close-btn:after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 2px;
+        height: 23px;
+        background: #fff;
+        min-height: auto;
+      }
+.atlus-cookie-message .wrapper .close-btn:before {
+        -webkit-transform: translate(-50%, -50%) rotate(45deg);
+                transform: translate(-50%, -50%) rotate(45deg);
+      }
+.atlus-cookie-message .wrapper .close-btn:after {
+        -webkit-transform: translate(-50%, -50%) rotate(-45deg);
+                transform: translate(-50%, -50%) rotate(-45deg);
+      }
+.cookie-twitter-box {
+  color: black;
+  width: 400px;
+  padding: 10px;
+  line-height: 1.5;
+  font-size: 16px;
+}
+.cookie-twitter-box a {
+    color: black;
+    text-decoration: underline !important;
+  }
+@media screen and (max-width: 750px) {
+  .toggle-box {
+    width: 10.5vw;
+    height: 5.7vw;
+  }
+
+  .toggle_label {
+    width: 10.5vw;
+    height: 5.7vw;
+    border-radius: 5vw;
+  }
+
+    .toggle_label:before {
+      width: 2.7vw;
+      height: 2.7vw;
+      left: 56%;
+    }
+
+    .toggle_label:after {
+      width: 4.6vw;
+      height: 4.6vw;
+      left: 0.5vw;
+      top: 0.5vw;
+    }
+
+  .toggle_input:checked + .toggle_label:after {
+    left: 5.6vw;
+  }
+
+  .toggle_input:checked + .toggle_label:before {
+    width: 3vw;
+    height: 3vw;
+    left: 19%;
+  }
+
+  .toggle_button {
+    width: 10.5vw;
+    height: 5.7vw;
+  }
+  .atlus-cookie-modal {
+    width: 100%;
+    height: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: end;
+        -ms-flex-align: end;
+            align-items: flex-end;
+    display: none;
+  }
+
+    .atlus-cookie-modal.show {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+
+    .atlus-cookie-modal .wrapper {
+      width: 100%;
+      min-height: auto;
+      background-color: white;
+      display: block;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+
+      .atlus-cookie-modal .wrapper h2 {
+        margin: 7.3vw 0 0 4.7vw;
+        font-size: 2.9vw;
+        font-weight: bold;
+      }
+
+      .atlus-cookie-modal .wrapper .detail {
+        margin: 3vw 4.7vw 0;
+        font-size: 2.4vw;
+        line-height: 1.9;
+      }
+
+      .atlus-cookie-modal .wrapper .check-list {
+        margin: 6vw 5vw 0 4.8vw !important;
+      }
+
+        .atlus-cookie-modal .wrapper .check-list li {
+          border: solid 1px #9b9b9b;
+          display: -webkit-box;
+          display: -ms-flexbox;
+          display: flex;
+          -webkit-box-align: center;
+              -ms-flex-align: center;
+                  align-items: center;
+          margin: 1.9vw 0 !important;
+          height: 8vw;
+          position: relative;
+          font-weight: bold;
+          font-size: 2.6vw;
+        }
+
+          .atlus-cookie-modal .wrapper .check-list li .cookie-type {
+            margin-left: 2.9vw;
+          }
+
+          .atlus-cookie-modal .wrapper .check-list li .remark {
+            right: 15vw;
+            font-size: 2.5vw;
+          }
+
+          .atlus-cookie-modal .wrapper .check-list li .toggle-box {
+            right: 1.8vw;
+          }
+
+      .atlus-cookie-modal .wrapper .buttons {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        width: 100%;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+        margin-top: 4vw 0 !important;
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+      }
+
+        .atlus-cookie-modal .wrapper .buttons button {
+          color: white;
+          font-weight: bold;
+          height: 8vw;
+          border: none;
+          width: 76vw !important;
+          border-radius: 4vw;
+        }
+
+        .atlus-cookie-modal .wrapper .buttons .deny-button {
+          margin: 2vw 0;
+        }
+
+      .atlus-cookie-modal .wrapper .close-btn {
+        display: block;
+        position: absolute;
+        width: 4vw;
+        height: 4vw;
+        top: 2.7vw;
+        right: 2vw;
+        border: none;
+        background: none;
+      }
+
+        .atlus-cookie-modal .wrapper .close-btn:before,
+        .atlus-cookie-modal .wrapper .close-btn:after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 2px;
+          height: 4vw;
+          background: #333;
+          min-height: auto;
+        }
+
+        .atlus-cookie-modal .wrapper .close-btn:before {
+          -webkit-transform: translate(-50%, -50%) rotate(45deg);
+                  transform: translate(-50%, -50%) rotate(45deg);
+        }
+
+        .atlus-cookie-modal .wrapper .close-btn:after {
+          -webkit-transform: translate(-50%, -50%) rotate(-45deg);
+                  transform: translate(-50%, -50%) rotate(-45deg);
+        }
+
+  .atlus-cookie-message {
+    position: fixed;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    color: white;
+    padding: 5vw 0 0;
+  }
+
+    .atlus-cookie-message .wrapper {
+      width: 100vw;
+      position: relative;
+      margin: auto;
+      display: block;
+    }
+
+      .atlus-cookie-message .wrapper .detail {
+        display: inline-block;
+        width: auto;
+        font-size: 2.4vw;
+        margin: 0 10.6vw;
+        line-height: 2;
+      }
+
+      .atlus-cookie-message .wrapper .buttons {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        width: auto;
+        position: relative;
+        top: auto;
+        right: auto;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+        margin: 5vw 0 12vw !important;
+      }
+
+        .atlus-cookie-message .wrapper .buttons button {
+          color: white;
+          font-weight: bold;
+          height: 9vw;
+          border: none;
+          width: 37vw !important;
+          font-size: 3vw;
+        }
+
+        .atlus-cookie-message .wrapper .buttons .setting-button {
+          background-color: black;
+          border: 1px white solid;
+          margin: 0 4vw 0 0;
+        }
+
+        .atlus-cookie-message .wrapper .buttons .allow-button {
+          border-radius: 4vw !important;
+          background-color: white;
+        }
+
+      .atlus-cookie-message .wrapper .close-btn {
+        display: block;
+        position: absolute;
+        width: 5.2vw;
+        height: 5.2vw;
+        top: -4vw;
+        right: 3.1vw;
+        border: none;
+        background: none;
+      }
+
+        .atlus-cookie-message .wrapper .close-btn:before,
+        .atlus-cookie-message .wrapper .close-btn:after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 2px;
+          height: 5.2vw;
+          background: #fff;
+          min-height: auto;
+        }
+
+        .atlus-cookie-message .wrapper .close-btn:before {
+          -webkit-transform: translate(-50%, -50%) rotate(45deg);
+                  transform: translate(-50%, -50%) rotate(45deg);
+        }
+
+        .atlus-cookie-message .wrapper .close-btn:after {
+          -webkit-transform: translate(-50%, -50%) rotate(-45deg);
+                  transform: translate(-50%, -50%) rotate(-45deg);
+        }
+}
+@media only screen and (min-width: 751px) and (max-width: 1280px) {
+    .atlus-cookie-message .wrapper {
+      width: 100vw;
+    }
+
+    .atlus-cookie-message .wrapper {
+      width: 100vw;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+    }
+
+      .atlus-cookie-message .wrapper .detail {
+        margin-left: 10px;
+        padding: 0 160px 0 50px;
+        width: auto;
+      }
+
+      .atlus-cookie-message .wrapper .buttons {
+        position: relative;
+        right: 105px;
+      }
+
+        @media screen and (max-width: 900px) {
+
+      .atlus-cookie-message .wrapper .buttons {
+          -ms-flex-wrap: wrap;
+              flex-wrap: wrap;
+          top: 0;
+          width: 445px
+      }
+
+          .atlus-cookie-message .wrapper .buttons .setting-button {
+            width: 160px;
+            margin: 0 0 10px;
+          }
+
+          .atlus-cookie-message .wrapper .buttons .allow-button {
+            width: 160px;
+          }
+        }
+
+        .atlus-cookie-message .wrapper .buttons .setting-button {
+          width: 145px;
+        }
+
+        .atlus-cookie-message .wrapper .buttons .deny-button {
+          width: 145px;
+        }
+
+        .atlus-cookie-message .wrapper .buttons .allow-button {
+          width: 145px;
+        }
+
+      .atlus-cookie-message .wrapper .close-btn {
+        right: 30px;
+      }
+}
+@media screen and (max-width: 900px) {
+    @media only screen and (min-width: 751px) and (max-width: 1280px) {
+
+      .atlus-cookie-message .wrapper .buttons {
+          -ms-flex-wrap: wrap;
+              flex-wrap: wrap;
+          top: 0;
+          width: 445px
+      }
+
+          .atlus-cookie-message .wrapper .buttons .setting-button {
+            width: 160px;
+            margin: 0 0 10px;
+          }
+
+          .atlus-cookie-message .wrapper .buttons .allow-button {
+            width: 160px;
+          }
+    }
+}

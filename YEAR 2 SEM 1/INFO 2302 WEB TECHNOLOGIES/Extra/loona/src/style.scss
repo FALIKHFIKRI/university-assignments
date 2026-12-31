@@ -1,0 +1,106 @@
+// @import url('https://fonts.googleapis.com/css?family=DM+Serif+Display&display=swap');
+
+@font-face {
+    font-family: "Spinwerad";
+    font-display: swap;
+    src: url("https://dl.dropbox.com/s/zkjko78z4uwq7jb/spinwerad.woff") format("woff");
+  }
+
+
+section.burn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #790105;
+  min-height: 100vh;
+  font-family: 'Spinwerad', serif;
+
+
+  font-size: 6.5rem;
+  @media (max-width: 768px) {
+    font-size: 3rem;
+  }
+  h1 {
+    margin: 0;
+    color: #eee;
+    letter-spacing: -6px;
+  }
+}
+
+
+// resets
+body {
+  line-height: 1.5;
+  min-height: 100vh;
+
+  background-color: var(--color-grey);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  position: relative;
+}
+
+html {
+  font-family: var(--body-font);
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*,
+*:before,
+*:after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+  margin: 0;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+pre {
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  border-radius: 6px;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: pre-wrap;
+  /* Since CSS 2.1 */
+  white-space: -moz-pre-wrap;
+  /* Mozilla, since 1999 */
+  white-space: -pre-wrap;
+  /* Opera 4-6 */
+  white-space: -o-pre-wrap;
+  /* Opera 7 */
+  word-wrap: break-word;
+  /* Internet Explorer 5.5+ */
+  user-select: all;
+  -webkit-user-select: all;
+  -moz-user-select: all;
+  -ms-user-select: all;
+}
+
+button {
+  cursor: pointer;
+  box-shadow: none;
+  border: none;
+}

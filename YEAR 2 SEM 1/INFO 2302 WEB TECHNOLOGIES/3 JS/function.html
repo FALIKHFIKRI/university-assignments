@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <label for="height">Enter your height (cm)</label>
+    <input type="text" id="height" name="height" />
+
+    <br>
+
+    <label for="weight">Enter your weight (kg)</label>
+    <input type="text" id="weight" name="weight" />
+    
+    <br>
+
+    <p>Your BMI is </p>
+    <button type="button" onclick="calculateBMI()">Calculate BMI</button>
+    <p id="result"></p>
+    <p id="category"></p>
+
+    <script>
+
+    /*    function calculateBMI(){ */
+
+/*      METHOD 1 LONG
+        var h = document.querySelector("#height");
+        h.textContent = height;
+
+        var w = document.querySelector("#weight");
+        w.textContent = weight;
+
+        let numH = Number(h.value);
+        let numW = Number(w.value);
+*/
+
+/*      METHOD 2 SIMPLIFY AND COMBINED
+        let h = Number(document.querySelector("#height").value);
+        let w = Number(document.querySelector("#weight").value);
+
+        let BMI=(w)/(h*h/10000);
+        document.getElementById("result").innerHTML = BMI;
+
+        var el = document.querySelector('#category');
+
+*/
+function calculateBMI() {
+        let h = Number($("#height").val());
+        let w = Number($("#weight").val());
+
+        let BMI = w / (h * h / 10000);
+        $("#result").text(BMI);
+
+        var el = $('#category');
+
+        if (BMI < 18) {
+            el.text('Underweight & so skinny slay me queen');
+        } else if (BMI >= 18 && BMI < 25) {
+            el.text('Normal');
+        } else {
+            el.text('Overweight');
+        }
+    }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,575 @@
+#loading,
+#loading-center,
+#loading-center-absolute {
+  width: 100%;
+  height: 100%;
+}
+#loading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #fff;
+}
+#loading-center {
+  display: table;
+  vertical-align: middle;
+}
+#loading-center-absolute {
+  z-index: 999;
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+}
+.moon,
+.moon2 {
+  width: 550px;
+  height: 550px;
+  -webkit-border-radius: 100%;
+     -moz-border-radius: 100%;
+          border-radius: 100%;
+}
+.moon {
+  display: inline-block;
+  overflow: hidden;
+}
+.moon2 {
+  position: absolute;
+  display: block;
+  background-color: #800080;
+}
+.container.logo {
+  z-index: 9999;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  margin: 0 auto;
+  width: 150px;
+  height: 100%;
+  padding: 25px;
+}
+.font {
+  margin: 12.5px;
+	width: 50px;
+	height: 50px;
+}
+.ieung.icon {
+  border: 2px solid #000;
+  -webkit-border-radius: 100%;
+     -moz-border-radius: 100%;
+          border-radius: 100%;
+  width: 46px;
+	height: 46px;
+}
+.digeut.icon {
+  border-color: #000;
+	border-width: 2px 0 2px 2px;
+	border-style: solid;
+	width: 48px;
+	height: 46px;
+}
+.eee.icon {
+	position: relative;
+	top: -10px;
+  -webkit-transform: rotate(45deg);
+      -ms-transform: rotate(45deg);
+          transform: rotate(45deg);
+  margin: 0 24px;
+  width: 2px;
+  height: 70px;
+  background-color: #dd3867;
+}
+.siot.icon {
+	position: relative;
+  margin-top: 48px;
+  width: 50px;
+  height: 2px;
+  background-color: #000;
+}
+.siot.icon:before {
+  content: '';
+  position: absolute;
+  top: -50px;
+	left: 12px;
+  -webkit-transform: rotate(27deg);
+      -ms-transform: rotate(27deg);
+          transform: rotate(27deg);
+  border-left: 2px solid #000;
+	width: 2px;
+	height: 55px;
+}
+.siot.icon:after {
+  content: '';
+  position: absolute;
+  top: -51px;
+  right: 10px;
+  -webkit-transform: rotate(-27deg);
+      -ms-transform: rotate(-27deg);
+          transform: rotate(-27deg);
+  border-left: 2px solid #000;
+  width: 2px;
+  height: 55px;
+}
+.nieun.icon {
+  border-color: #000;
+  border-width: 0 0 2px 2px;
+  border-style: solid;
+	width: 48px;
+	height: 48px;
+}
+@-webkit-keyframes white { 100% { border-color: #fff; } }
+@-moz-keyframes white { 100% { border-color: #fff; } }
+@keyframes bgwhite { 100% { background-color: #fff; } }
+@-webkit-keyframes bgwhite { 100% { background-color: #fff; } }
+@-moz-keyframes bgwhite { 100% { background-color: #fff; } }
+@keyframes bgwhite { 100% { background-color: #fff; } }
+@-webkit-keyframes yellow { 100% { background-color: #ffca13; } }
+@-moz-keyframes yellow { 100% { background-color: #ffca13; } }
+@keyframes yellow { 100% { background-color: #ffca13; } }
+
+/* ANIMATION ONE */
+.ieung.icon.one {
+	opacity: 0;
+	-webkit-transform: scale(0, 0);
+			-ms-transform: scale(0, 0);
+					transform: scale(0, 0);
+	-webkit-animation: magnify 0.5s ease, white 1.5s ease 2.5s;
+					animation: magnify 0.5s ease, white 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes magnify {
+	to {
+		opacity: 1;
+		-webkit-transform: scale(1, 1);
+				-ms-transform: scale(1, 1);
+    				transform: scale(1, 1);
+	}
+}
+@-moz-keyframes magnify {
+	to {
+		opacity: 1;
+		-webkit-transform: scale(1, 1);
+				-ms-transform: scale(1, 1);
+    				transform: scale(1, 1);
+	}
+}
+@keyframes magnify {
+	to {
+		opacity: 1;
+		-webkit-transform: scale(1, 1);
+				-ms-transform: scale(1, 1);
+    				transform: scale(1, 1);
+	}
+}
+.ieung.icon.two {
+	position: relative;
+	left: -25px;
+	opacity: 0;
+	-webkit-animation: fromleft 0.5s ease 0.5s, white 1.5s ease 2.5s;
+					animation: fromleft 0.5s ease 0.5s, white 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes fromleft {
+	to {
+		position: relative;
+		left: 0;
+		opacity: 1;
+	}
+}
+@-moz-keyframes fromleft {
+	to {
+		position: relative;
+		left: 0;
+		opacity: 1;
+	}
+}
+@keyframes fromleft {
+	to {
+		position: relative;
+		left: 0;
+		opacity: 1;
+	}
+}
+.digeut.icon {
+	opacity: 0;
+	-webkit-transform: rotate(90deg);
+			-ms-transform: rotate(90deg);
+					transform: rotate(90deg);
+	-webkit-transform-origin: 0 100%;
+			-ms-transform-origin: 0 100%;
+					transform-origin: 0 100%;
+	-webkit-animation: digeut 0.5s ease 0.25s, white 1.5s ease 2.5s;
+					animation: digeut 0.5s ease 0.25s, white 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes digeut {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(0deg);
+				-ms-transform: rotate(0deg);
+						transform: rotate(0deg);
+	}
+}
+@-moz-keyframes digeut {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(0deg);
+				-ms-transform: rotate(0deg);
+						transform: rotate(0deg);
+	}
+}
+@keyframes digeut {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(0deg);
+				-ms-transform: rotate(0deg);
+						transform: rotate(0deg);
+	}
+}
+.eee.icon {
+	opacity: 0;
+	-webkit-transform: rotate(180deg);
+			-ms-transform: rotate(180deg);
+					transform: rotate(180deg);
+	-webkit-transform-origin: 50% 50%;
+			-ms-transform-origin: 50% 50%;
+					transform-origin: 50% 50%;
+	-webkit-animation: eee 0.5s ease 1.25s, yellow 1.5s ease 2.5s;
+					animation: eee 0.5s ease 1.25s, yellow 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes eee {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(45deg);
+				-ms-transform: rotate(45deg);
+						transform: rotate(45deg);
+	}
+}
+@-moz-keyframes eee {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(45deg);
+				-ms-transform: rotate(45deg);
+						transform: rotate(45deg);
+	}
+}
+@keyframes eee {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(45deg);
+				-ms-transform: rotate(45deg);
+						transform: rotate(45deg);
+	}
+}
+.siot.icon {
+	bottom: -50px;
+	opacity: 0;
+	-webkit-animation: siot 0.5s ease 0.75s, bgwhite 1.5s ease 2.5s;
+					animation: siot 0.5s ease 0.75s, bgwhite 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes siot {
+	to {
+		bottom: 0;
+		opacity: 1;
+	}
+}
+@-moz-keyframes siot {
+	to {
+		bottom: 0;
+		opacity: 1;
+	}
+}
+@keyframes siot {
+	to {
+		bottom: 0;
+		opacity: 1;
+	}
+}
+.siot.icon:before, .siot.icon:after {
+	-webkit-animation: white 1.5s ease 2.5s;
+					animation: white 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+.nieun.icon {
+	opacity: 0;
+	-webkit-transform: rotate(-90deg);
+			-ms-transform: rotate(-90deg);
+					transform: rotate(-90deg);
+	-webkit-animation: nieun 0.5s ease 1s, white 1.5s ease 2.5s;
+					animation: nieun 0.5s ease 1s, white 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes nieun {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(0deg);
+				-ms-transform: rotate(0deg);
+						transform: rotate(0deg);
+	}
+}
+@-moz-keyframes nieun {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(0deg);
+				-ms-transform: rotate(0deg);
+						transform: rotate(0deg);
+	}
+}
+@keyframes nieun {
+	to {
+		opacity: 1;
+		-webkit-transform: rotate(0deg);
+				-ms-transform: rotate(0deg);
+						transform: rotate(0deg);
+	}
+}
+
+/* ANIMATION TWO */
+#loading {
+	-webkit-animation: red 0.2s ease 3s;
+					animation: red 0.2s ease 3s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes red { 100% { background-color: #d3222a; } }
+@-moz-keyframes red { 100% { background-color: #d3222a; } }
+@keyframes red { 100% { background-color: #d3222a; } }
+.moon {
+	-webkit-animation: yellow 0.2s ease 3s;
+					animation: yellow 0.2s ease 3s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+.moon2 {
+	overflow: hidden;
+	visibility: hidden;
+	-webkit-transform: translateX(-50%);
+			-ms-transform: translateX(-50%);
+  				transform: translateX(-50%);
+	-webkit-animation: visible 0.8s ease-out 3s;
+					animation: visible 0.8s ease-out 3s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes visible {
+	50%, 100% { visibility: visible; }
+	100% {
+		-webkit-transform: none;
+				-ms-transform: none;
+  					transform: none;
+	}
+}
+@-moz-keyframes visible {
+	50%, 100% { visibility: visible; }
+	100% {
+		-webkit-transform: none;
+				-ms-transform: none;
+  					transform: none;
+	}
+}
+@keyframes visible {
+	50%, 100% { visibility: visible; }
+	100% {
+		-webkit-transform: none;
+				-ms-transform: none;
+  					transform: none;
+	}
+}
+.container.logo {
+	-webkit-animation: resize 1.5s ease 2.5s, zoomout 2s linear 3.5s;
+					animation: resize 1.5s ease 2.5s, zoomout 2s linear 3.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes resize {
+	100% {
+		flex-wrap: nowrap;
+		margin: 0;
+		width: auto;
+		padding: 0;
+	}
+}
+@-moz-keyframes resize {
+	100% {
+		flex-wrap: nowrap;
+		margin: 0;
+		width: 100%;
+		padding: 0;
+	}
+}
+@keyframes resize {
+	100% {
+		flex-wrap: nowrap;
+		margin: 0;
+		width: 100%;
+		padding: 0;
+	}
+}
+@-webkit-keyframes zoomout {
+	100% {
+		-webkit-transform: scale(0.9, 0.9);
+				-ms-transform: scale(0.9, 0.9);
+						transform: scale(0.9, 0.9);
+	}
+}
+@-moz-keyframes zoomout {
+	100% {
+		-webkit-transform: scale(0.9, 0.9);
+				-ms-transform: scale(0.9, 0.9);
+						transform: scale(0.9, 0.9);
+	}
+}
+@keyframes zoomout {
+	100% {
+		-webkit-transform: scale(0.9, 0.9);
+				-ms-transform: scale(0.9, 0.9);
+						transform: scale(0.9, 0.9);
+	}
+}
+.hana,
+.dul,
+.set,
+.net,
+.daseot,
+.yeoseot  {
+	-webkit-animation: nomargin 1.5s ease 2.5s;
+					animation: nomargin 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes nomargin { 100% { padding: 0; } }
+@-moz-keyframes nomargin { 100% { padding: 0; } }
+@keyframes nomargin { 100% { padding: 0; } }
+.hana {
+	-webkit-animation: ill 1.5s ease 2.5s;
+					animation: ill 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes ill {
+	0% 		{ order: 1; }
+	100% 	{ order: 3; margin: 5px; }
+}
+@-moz-keyframes ill {
+	0% 		{ order: 1; }
+	100% 	{ order: 3; margin: 5px; }
+}
+@keyframes ill {
+	0% 		{ order: 1; }
+	100% 	{ order: 3; margin: 5px; }
+}
+.dul {
+	-webkit-animation: eeh 1.5s ease 2.5s;
+					animation: eeh 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes eeh {
+	0% 		{ order: 2; }
+	100% 	{ order: 4;
+		-webkit-transform: rotate(90deg);
+				-ms-transform: rotate(90deg);
+						transform: rotate(90deg);
+		margin: 5px;
+	}
+}
+@-moz-keyframes eeh {
+	0% 		{ order: 2; }
+	100% 	{ order: 4;
+		-webkit-transform: rotate(90deg);
+				-ms-transform: rotate(90deg);
+						transform: rotate(90deg);
+		margin: 5px;
+	}
+}
+@keyframes eeh {
+	0% 		{ order: 2; }
+	100% 	{ order: 4;
+		-webkit-transform: rotate(90deg);
+				-ms-transform: rotate(90deg);
+						transform: rotate(90deg);
+		margin: 5px;
+	}
+}
+.set {
+	-webkit-animation: sam 1.5s ease 2.5s;
+					animation: sam 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes sam {
+	0% 		{ order: 3; }
+	100% 	{ order: 2; margin: 5px; }
+}
+@-moz-keyframes sam {
+	0% 		{ order: 3; }
+	100% 	{ order: 2; margin: 5px; }
+}
+@keyframes sam {
+	0% 		{ order: 3; }
+	100% 	{ order: 2; margin: 5px; }
+}
+.net {
+	-webkit-animation: saa 1.5s ease 2.5s;
+					animation: saa 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes saa {
+	0% 		{ order: 4; }
+	100% 	{ order: 6; margin: 5px; }
+}
+@-moz-keyframes saa {
+	0% 		{ order: 4; }
+	100% 	{ order: 6; margin: 5px; }
+}
+@keyframes saa {
+	0% { order: 4; }
+	100% { order: 6; margin: 5px; }
+}
+.daseot {
+	-webkit-animation: ohh 1.5s ease 2.5s;
+					animation: ohh 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes ohh {
+	0% 		{ order: 5; }
+	100% 	{ order: 5; margin: 5px; }
+}
+@-moz-keyframes ohh {
+	0% 		{ order: 5; }
+	100% 	{ order: 5; margin: 5px; }
+}
+@keyframes ohh {
+	0% 		{ order: 5; }
+	100% 	{ order: 5; margin: 5px; }
+}
+.yeoseot {
+	-webkit-animation: yuk 1.5s ease 2.5s;
+					animation: yuk 1.5s ease 2.5s;
+	-webkit-animation-fill-mode: forwards;
+					animation-fill-mode: forwards;
+}
+@-webkit-keyframes yuk {
+	0% 		{ order: 6; }
+	100% 	{ order: 1; margin: 5px; }
+}
+@-moz-keyframes yuk {
+	0% 		{ order: 6; }
+	100% 	{ order: 1; margin: 5px; }
+}
+@keyframes yuk {
+	0% 		{ order: 6; }
+	100% 	{ order: 1; margin: 5px; }
+}
